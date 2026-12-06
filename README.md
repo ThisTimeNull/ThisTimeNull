@@ -13,7 +13,7 @@
 
 ### Work Experience
 * <a href="https://edu.potens.ai/corporate-training/gen-ai-training">코멘토•포텐스닷</a> Education Manager | 2026.03 - 2026.08
-* <a href="https://www.lgcns.com/kr">LG CNS</a> Innovation Studio 사원 | 2026.08 - ing
+* <a href="https://www.lgcns.com/kr">LG CNS</a> Innovation Studio 프리랜서 | 2026.08 - ing
 
 ### Activities
 
